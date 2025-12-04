@@ -25,7 +25,7 @@ class CreateHeadersToolFlet:
             width=130
         )
         self.end_var = ft.Dropdown(
-            label="מספר סימן מקסימלי",
+            label="מספר כותרת מקסימלית",
             options=[ft.dropdown.Option(str(i)) for i in range(1, 1000)],
             value="999",
             width=130
@@ -146,7 +146,7 @@ class CreateHeadersToolFlet:
             print("[DEBUG] ValueError: end or level_num not valid")
             self.show_custom_message(
                 "קלט לא תקין",
-                [("אנא הזן 'מספר סימן מקסימלי' ו'רמת כותרת' תקינים", 12)]
+                [("אנא הזן 'מספר כותרת מקסימלית' ו'רמת כותרת' תקינים", 12)]
             )
             return
 

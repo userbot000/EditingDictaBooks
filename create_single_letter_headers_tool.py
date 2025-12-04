@@ -42,7 +42,7 @@ class CreateSingleLetterHeadersToolFlet:
             width=350
         )
         self.max_sign_var = ft.Dropdown(
-            label="מספר סימן מקסימלי",
+            label="מספר כותרת מקסימלית",
             options=[ft.dropdown.Option(str(i)) for i in range(1, 1000)],
             value="999",
             width=100
@@ -129,7 +129,7 @@ class CreateSingleLetterHeadersToolFlet:
             end = int(self.max_sign_var.value)
             level_num = int(self.level_var.value)
         except ValueError:
-            self.show_custom_message("קלט לא תקין", "אנא הזן 'מספר סימן מקסימלי' ו'רמת כותרת' תקינים")
+            self.show_custom_message("קלט לא תקין", "אנא הזן 'מספר כותרת מקסימלית' ו'רמת כותרת' תקינים")
             return
 
         if not book_file:

@@ -32,7 +32,7 @@ class CreateHeadersToolFlet:
             width=130
         )
         self.end_var = ft.Dropdown(
-            label="מספר סימן מקסימלי",
+            label="מספר כותרת מקסימלית",
             options=[ft.dropdown.Option(str(i)) for i in range(1, 1000)],
             value="999",
             width=130
@@ -154,7 +154,7 @@ class CreateHeadersToolFlet:
             print("[DEBUG] ValueError: end or level_num not valid")
             self.show_custom_message(
                 "קלט לא תקין",
-                [("אנא הזן 'מספר סימן מקסימלי' ו'רמת כותרת' תקינים", 12)]
+                [("אנא הזן 'מספר כותרת מקסימלית' ו'רמת כותרת' תקינים", 12)]
             )
             return
 
@@ -237,7 +237,7 @@ class CreateSingleLetterHeadersToolFlet:
             width=350
         )
         self.max_sign_var = ft.Dropdown(
-            label="מספר סימן מקסימלי",
+            label="מספר כותרת מקסימלית",
             options=[ft.dropdown.Option(str(i)) for i in range(1, 1000)],
             value="999",
             width=100
@@ -324,7 +324,7 @@ class CreateSingleLetterHeadersToolFlet:
             end = int(self.max_sign_var.value)
             level_num = int(self.level_var.value)
         except ValueError:
-            self.show_custom_message("קלט לא תקין", "אנא הזן 'מספר סימן מקסימלי' ו'רמת כותרת' תקינים")
+            self.show_custom_message("קלט לא תקין", "אנא הזן 'מספר כותרת מקסימלית' ו'רמת כותרת' תקינים")
             return
 
         if not book_file:
@@ -2376,7 +2376,7 @@ def main(page: ft.Page):
         popup8 = ft.Container(
             content=ft.Column([
                 ft.Container(
-                    content=ft.Text("המרת תמונה ל-HTML", size=24, weight="w500"),
+                    content=ft.Text("המרת תמונה לטקסט", size=24, weight="w500"),
                     bgcolor=ft.Colors.AMBER_50,
                     padding=15,
                     border_radius=ft.border_radius.only(top_left=8, top_right=8)
@@ -2534,7 +2534,7 @@ def main(page: ft.Page):
             ("הדגשה וניקוד", ft.Icons.FORMAT_BOLD, popup5),
             ("כותרות עמוד ב", ft.Icons.FIND_IN_PAGE, popup6),
             ("החלפת עמוד ב", ft.Icons.SWAP_HORIZ, popup7),
-            ("המרת תמונה ל-HTML", ft.Icons.IMAGE, popup8),
+            ("המרת תמונה לטקסט", ft.Icons.IMAGE, popup8),
             ("בדיקת שגיאות", ft.Icons.SPELLCHECK, popup9),
             ("סנכרון ספרי דיקטה", ft.Icons.SYNC, popup10),
             ("בדיקת שגיאות בכותרות", ft.Icons.BUG_REPORT, popup_error_checker), 
