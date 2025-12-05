@@ -25,7 +25,7 @@ from version_manager import VersionManager, VersionDialogFlet
 from ocr_tool import OCRToolFlet
 
 # גרסת התוכנה - משתנה גלובלי מרכזי
-VERSION = "3.8.0"
+VERSION = "4.0.0"
 
 # מחלקה ראשית    
 
