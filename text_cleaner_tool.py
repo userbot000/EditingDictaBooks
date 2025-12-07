@@ -69,9 +69,9 @@ class TextCleanerToolFlet:
             if self.checkboxes["remove_spaces_around_newlines"].value:
                 text = re.sub(r'\s*\n\s*', '\n', text)
             if self.checkboxes["replace_double_quotes"].value:
-                text = text.replace("''", '"').replace("``", '"').replace("''", '"')
+                text = text.replace("''", '"').replace("``", '"').replace("’’", '"').replace("׳׳", '"').replace("‘‘", '"')
             if self.checkboxes["normalize_quotes"].value:
-                text = text.replace(""", '"').replace(""", '"').replace("'", "'").replace("'", "'").replace("„", '"')
+                text = text.replace("“", '"').replace("”", '"').replace("‘", "'").replace("’", "'").replace("„", '"').replace("׳", "'").replace("`", "'")
 
             text = text.rstrip()
 

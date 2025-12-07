@@ -25,7 +25,7 @@ from version_manager import VersionManager, VersionDialogFlet
 from ocr_tool import OCRToolFlet
 
 # גרסת התוכנה - משתנה גלובלי מרכזי
-VERSION = "3.8.0"
+VERSION = "4.0.0"
 
 # מחלקה ראשית    
 
@@ -443,7 +443,7 @@ def main(page: ft.Page):
 
         raw_mode_btn = ft.IconButton(
             icon=ft.Icons.EDIT_NOTE,
-            tooltip="פתח בנוטפד",
+            tooltip="פתח בפנקס רשימות",
             on_click=toggle_raw_mode
         )
    
@@ -714,7 +714,7 @@ def main(page: ft.Page):
         popup8 = ft.Container(
             content=ft.Column([
                 ft.Container(
-                    content=ft.Text("המרת תמונה ל-HTML", size=24, weight="w500"),
+                    content=ft.Text("המרת תמונה לטקסט", size=24, weight="w500"),
                     bgcolor=ft.Colors.AMBER_50,
                     padding=15,
                     border_radius=ft.border_radius.only(top_left=8, top_right=8)
@@ -825,7 +825,6 @@ def main(page: ft.Page):
                 ft.Container(
                     content=ft.Row(
                         [
-                            ft.Text("בדיקת שגיאות בכותרות", size=24, weight="w500"),
                             ft.IconButton(
                                 icon=ft.Icons.CLOSE,
                                 icon_color=ft.Colors.GREY_800,
@@ -835,7 +834,7 @@ def main(page: ft.Page):
                         alignment=ft.MainAxisAlignment.SPACE_BETWEEN
                     ),
                     bgcolor=ft.Colors.PINK_50,
-                    padding=15,
+                    padding=5,
                     border_radius=ft.border_radius.only(top_left=8, top_right=8)
                 ),
                 ft.Container(
@@ -899,7 +898,7 @@ def main(page: ft.Page):
             ("הדגשה וניקוד", ft.Icons.FORMAT_BOLD, popup5),
             ("כותרות עמוד ב", ft.Icons.FIND_IN_PAGE, popup6),
             ("החלפת עמוד ב", ft.Icons.SWAP_HORIZ, popup7),
-            ("המרת תמונה ל-HTML", ft.Icons.IMAGE, popup8),
+            ("המרת תמונה לטקסט", ft.Icons.IMAGE, popup8),
             ("בדיקת שגיאות", ft.Icons.SPELLCHECK, popup9),
             ("סנכרון ספרי דיקטה", ft.Icons.SYNC, popup10),
             ("OCR", ft.Icons.DOCUMENT_SCANNER, popup11),
